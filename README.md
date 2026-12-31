@@ -14,30 +14,7 @@ Want to see more of my work? Check out my portfolio → [danton-rm.vercel.app](h
 
 </td>
 <td width="35%" align="center">
-<img src="https://media.giphy.com/media/zaNNXbxNFwsM4fwN2R/giphy.gif" width="220" alt="Void meme gif" />
-</td>
-</tr>
-</table>
-
-## Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/JosepRivera/overload-server"><img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800&h=450&fit=crop&q=80" width="100%" alt="Overload" /></a>
-
-<h3 align="center"><a href="https://github.com/JosepRivera/overload-server">🏋️ Overload</a></h3>
-
-Strength-training platform that turns every logged set into data — volume moved, personal records, and estimated 1RM.
-
-</td>
-<td width="50%" valign="top">
-<a href="https://kilo-docs-mu.vercel.app/producto/vision-general/"><img src="assets/kilo-mobile-screens.jpg" width="100%" alt="Kilo mobile app: today's purchase list, supplies, and savings" /></a>
-
-<h3 align="center"><a href="https://kilo-docs-mu.vercel.app/producto/vision-general/">🥬 Kilo</a></h3>
-
-Mobile app that helps small restaurants in Lima stop buying supplies "by eye" — voice logging, Holt-Winters demand forecasting, purchase recommendations, expiry alerts, and savings tracking.
-
+<img src="assets/cat-chips.gif" width="220" alt="Cat eating chips" />
 </td>
 </tr>
 </table>
