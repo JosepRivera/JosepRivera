@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="https://music.youtube.com/watch?v=hDZQ9YHZZ5Q"><img src="assets/now-playing.svg" width="100%" alt="Exulansis by Wiv, from the album Black Meadow" /></a>
+  <a href="https://music.youtube.com/watch?v=hDZQ9YHZZ5Q"><img src="assets/now-playing.svg" width="100%" alt="exulansis by wiv, from the album black meadow" /></a>
 </div>
 
 ## Stats & Languages
