@@ -1,8 +1,4 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=58a6ff&center=true&vCenter=true&width=800&lines=Concepts+over+code.+Foundations+over+frameworks.;Backend+Developer;Software+Designer+%26+Developer" alt="Typing SVG" />
-</div>
-
-<div align="center">
   <a href="https://music.youtube.com/watch?v=hDZQ9YHZZ5Q"><img src="assets/now-playing.svg" width="100%" alt="Exulansis by Wiv, from the album Black Meadow" /></a>
 </div>
 
