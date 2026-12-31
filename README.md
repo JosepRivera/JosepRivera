@@ -2,22 +2,9 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=58a6ff&center=true&vCenter=true&width=800&lines=Concepts+over+code.+Foundations+over+frameworks.;Backend+Developer;Software+Designer+%26+Developer" alt="Typing SVG" />
 </div>
 
-## About Me
-
-<table>
-<tr>
-<td width="65%">
-
-Backend Developer with experience building software for clients across different industries. I like to understand what each project needs, make well-grounded technical decisions, and build scalable, maintainable solutions that put long-term software quality first.
-
-Want to see more of my work? Check out my portfolio → [danton-rm.vercel.app](https://danton-rm.vercel.app)
-
-</td>
-<td width="35%" align="center">
-<img src="assets/cat-chips.gif" width="220" alt="Cat eating chips" />
-</td>
-</tr>
-</table>
+<div align="center">
+  <a href="https://music.youtube.com/watch?v=hDZQ9YHZZ5Q"><img src="assets/now-playing.svg" width="100%" alt="Exulansis by Wiv, from the album Black Meadow" /></a>
+</div>
 
 ## Stats & Languages
 
