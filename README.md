@@ -5,8 +5,8 @@
 ## Stats & Languages
 
 <div align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=JosepRivera&amp;bg_color=0d1117&amp;title_color=58a6ff&amp;text_color=c9d1d9&amp;icon_color=58a6ff&amp;ring_color=58a6ff&amp;hide_border=true&amp;border_radius=8&amp;card_width=460&amp;show_icons=true&amp;include_all_commits=true&amp;hide=stars,issues&amp;show=contributions,prs_merged_percentage&amp;contribs_include_own_repos=true&amp;rank_icon=github&amp;hide_title=true" width="49%" alt="GitHub stats" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=JosepRivera&amp;bg_color=0d1117&amp;title_color=58a6ff&amp;text_color=c9d1d9&amp;icon_color=58a6ff&amp;ring_color=58a6ff&amp;hide_border=true&amp;border_radius=8&amp;card_width=460&amp;layout=compact&amp;langs_count=8&amp;hide=mdx,css,html&amp;size_weight=0.5&amp;count_weight=0.5&amp;hide_title=true" width="49%" alt="Top languages" />
+  <img src="https://github-stats-extended.vercel.app/api?username=JosepRivera&amp;bg_color=0d1117&amp;title_color=58a6ff&amp;text_color=c9d1d9&amp;icon_color=58a6ff&amp;ring_color=58a6ff&amp;hide_border=true&amp;border_radius=8&amp;card_width=460&amp;show_icons=true&amp;include_all_commits=true&amp;hide=stars,issues&amp;show=contributions,prs_merged_percentage&amp;contribs_include_own_repos=true&amp;rank_icon=github&amp;line_height=32&amp;hide_title=true" width="49%" align="top" alt="GitHub stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=JosepRivera&amp;bg_color=0d1117&amp;title_color=58a6ff&amp;text_color=c9d1d9&amp;icon_color=58a6ff&amp;ring_color=58a6ff&amp;hide_border=true&amp;border_radius=8&amp;card_width=460&amp;layout=normal&amp;langs_count=4&amp;prog_bar_bg_color=21262d&amp;hide=mdx,css,html&amp;size_weight=0.5&amp;count_weight=0.5&amp;hide_title=true" width="49%" align="top" alt="Top languages" />
 </div>
 
 ## GitHub Activity
