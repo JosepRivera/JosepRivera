@@ -12,5 +12,5 @@
 ## GitHub Activity
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=JosepRivera&amp;hide_title=true&amp;bg_color=0d1117&amp;color=c9d1d9&amp;line=8fa5a3&amp;point=e4e6e3&amp;area_color=8a4048&amp;area=true&amp;hide_border=true&amp;height=300" width="100%" alt="Activity graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=JosepRivera&amp;custom_title=am%20I%20still%20in%20here%20behind%20my%20eyes%3F&amp;title_color=a3aeab&amp;bg_color=0d1117&amp;color=c9d1d9&amp;line=8fa5a3&amp;point=e4e6e3&amp;area_color=8a4048&amp;area=true&amp;hide_border=true&amp;height=300" width="100%" alt="Activity graph" />
 </div>
